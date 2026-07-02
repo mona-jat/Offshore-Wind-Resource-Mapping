@@ -1,0 +1,7 @@
+data/patches/
+data/labels/
+data/processed/
+__pycache__/
+*.pyc
+.DS_Store
+*.tif

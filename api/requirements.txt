@@ -1,0 +1,14 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+numpy
+rasterio
+torch
+torchvision
+matplotlib
+python-multipart
+
+//for run this 
+cd /Users/mona/ocean-wind-estimation/api
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+
+http://localhost:8000/docs
